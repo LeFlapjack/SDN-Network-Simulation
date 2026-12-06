@@ -1,9 +1,35 @@
 Project Overview
 
-Implements a Software-Defined Network(SDN), in a virtual environment using Mininet, Python, and Openflow. The topology of the network consists of five separate subnets, each with their own network address, with a python controller managing the network traffic. It's designed to emulate a University's network, with four different subnets. These subnets are the IT departent, the Student Housing LAN, the Faculty LAN, and the University data center. Each subnet is comprised of 3 different hosts, all connected to a switch, and then all of the subnet's switches are connected to a core switch, which itself is connected to 3 other hosts.
+This project implements a simulated Software-Defined Network (SDN) using Mininet and a Python-based SDN controller.The network consists of five segmented subnets connected through virtual switches. A centralized controller manages network traffic using OpenFlow rules, allowing for programmable traffic forwarding, access control, and network isolation.
 
-I've implemented various rules for traffic namely, filtering for only ARP, TCP, UDP, and ICMP packets, 
+Objectives
 
-The controller has implemented various rules of traffic flow, with it filtering for TCP, UDP, ARP, and ICMP packets. If a switch receives an ARP packet, from any of its hosts, it floods the packet, letting every host know every other host's MAC address in the process, and if it is any of the other 3 aforementioned packets, it subjects the packet to arbitrary filtering rules.
+Design and simulate a virtual network using Mininet.
+Implement centralized network control through a Python-based SDN controller.
+Configure multiple subnets to simulate network segmentation.
+Implement traffic filtering and access control using OpenFlow rules.
+Test network connectivity and verify traffic isolation between network segments.
 
-The four subnets are the IT department, the Student Housing Lan, the Faculty LAN, and the University Data Center.
+Technologies Used
+Mininet: Network emulation and virtual topology creation.
+Python: SDN controller implementation.
+OpenFlow: Communication protocol between the controller and virtual switches.
+Linux: Development and execution environment.
+
+Network Architecture
+
+The simulated network consists of five subnets connected through virtual OpenFlow switches.
+The SDN controller communicates with the switches to manage traffic forwarding and enforce network policies.
+Key architectural components:
+Controller: Centralized management of network behavior and traffic policies.
+Virtual Switches: Forward packets according to installed flow rules.
+Virtual Hosts: Represent end devices connected to the network.
+
+Testing and Validation
+
+Network functionality was evaluated through connectivity and traffic-filtering tests.
+Testing included:
+Verifying connectivity between hosts using ping.
+Testing communication between different subnets.
+Validating traffic filtering and firewall rules.
+Confirming that restricted traffic was blocked according to configured policies.
