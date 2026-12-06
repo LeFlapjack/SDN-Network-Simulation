@@ -1,6 +1,6 @@
 ## **Project Overview**
 
-This project implements a simulated Software-Defined Network (SDN) using Mininet and a Python-based SDN controller.The network consists of five segmented subnets connected through virtual switches. A centralized controller manages network traffic using OpenFlow rules, allowing for programmable traffic forwarding, access control, and network isolation.
+A working simulated Software-Defined Network in Mininet with a python controller.The network consists of five segmented subnets connected through virtual switches. A centralized controller manages network traffic using OpenFlow rules, allowing for programmable traffic forwarding, access control, and network isolation.
 
 ## **Objectives**
 
